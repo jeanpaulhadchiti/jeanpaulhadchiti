@@ -48,10 +48,6 @@ Worked with Microsoft Power Platform, Dynamics 365, Dataverse, and business proc
 
 Gained experience in Java backend development, Oracle databases, PL/SQL, and data integration.
 
-**BUTEC — IT**
-
-Worked with IT support, systems administration, and technical troubleshooting.
-
 ## 🎯 What I'm Currently Focused On
 
 - Developing and improving FieldOps Pro
